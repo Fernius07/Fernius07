@@ -14,13 +14,6 @@
   <img src="https://www.gitskins.com/api/section/projects?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 projects visual" />
 </p>
 
-- [Metro-Bilbao](https://github.com/Fernius07/Metro-Bilbao) · ★ 2
-- [GTA-VI-Radios](https://github.com/Fernius07/GTA-VI-Radios) · ★ 1 — Interactive GTA VI web radio simulator with 25 continuous stations that broadcast in real time acros
-- [Ecoembes](https://github.com/Fernius07/Ecoembes) · ★ 1 — Proyecto en Equipo (DS-05) para la asignatura de Diseño del Software del Grado en Ingeniería Informá
-- [Examenes_Ejercicios_ProgIV](https://github.com/Fernius07/Examenes_Ejercicios_ProgIV) · ★ 1 — Ejercicios y exámenes de la asignatura de Programación IV del Grado en Ingeniería Informática de la 
-- [trayko](https://github.com/Fernius07/trayko) · ★ 1 — Trayko no es una simple lista digital. Es un ecosistema inteligente que elimina el estrés del superm
-- [csv-visual](https://github.com/Fernius07/csv-visual) · ★ 1
-
 </details>
 
 <details>
@@ -64,5 +57,3 @@
 </p>
 
 </details>
-
-<p align="center"><sub>Iñigo Fernández García · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernius07">GitSkins</a></sub></p>
