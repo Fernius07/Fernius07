@@ -1,0 +1,45 @@
+name: Update Profile Panels
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/update-panels.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-panels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate live SVG panels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Fernius07
+        run: node scripts/generate-panels.mjs
+
+      - name: Commit and push updated panels
+        run: |
+          if git diff --quiet assets/; then
+            echo "No panel changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore: update profile SVG panels"
+          git push

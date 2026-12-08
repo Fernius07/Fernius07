@@ -1,33 +1,33 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fernius07"><img src="https://www.gitskins.com/api/section/hero?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 hero visual" /></a>
+  <a href="https://github.com/Fernius07"><img src="./assets/hero.svg" alt="Fernius07 hero panel" /></a>
 </p>
 
 ## 📌 Top Projects
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 projects visual" />
+  <img src="./assets/projects.svg" alt="Fernius07 top projects panel" />
 </p>
 
 ## 🧰 Stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 stack visual" />
+  <img src="./assets/stack.svg" alt="Fernius07 language stack panel" />
 </p>
 
 ## 📊 By the Numbers
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 stats visual" />
+  <img src="./assets/stats.svg" alt="Fernius07 profile stats panel" />
 </p>
 
 ## 🟩 Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=fernius07&theme=neon" alt="fernius07 contribution activity" />
+  <img src="./assets/heatmap.svg" alt="Fernius07 contribution activity panel" />
 </p>
 
 ## 👋 Say Hello
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 social visual" />
+  <a href="https://github.com/Fernius07"><img src="./assets/social.svg" alt="Fernius07 social panel" /></a>
 </p>
