@@ -19,8 +19,6 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>25</b> public repositories, <b>8</b> stars, <b>325</b> contributions in the last year, a longest streak of <b>4</b> days and <b>4</b> followers.
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 stats visual" />
 </p>
