@@ -1,19 +1,68 @@
-# 💫 About Me:
-👋 ¡Hola! Soy estudiante de Ingeniería Informática en la Universidad de Deusto. <br>👋 Hi there! I am a Computer Engineering student at the University of Deusto.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fernius07"><img src="https://www.gitskins.com/api/section/hero?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 hero visual" /></a>
+</p>
 
+<p align="center"><b>Iñigo Fernández García</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/614472958773166113) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/iñigo-fernández-garcía/) 
+<p align="center"><a href="https://github.com/fernius07">GitHub</a></p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Fernius07&theme=aura&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Fernius07&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Fernius07&theme=aura&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 projects visual" />
+</p>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/fernius07yt) 
+- [Metro-Bilbao](https://github.com/Fernius07/Metro-Bilbao) · ★ 2
+- [GTA-VI-Radios](https://github.com/Fernius07/GTA-VI-Radios) · ★ 1 — Interactive GTA VI web radio simulator with 25 continuous stations that broadcast in real time acros
+- [Ecoembes](https://github.com/Fernius07/Ecoembes) · ★ 1 — Proyecto en Equipo (DS-05) para la asignatura de Diseño del Software del Grado en Ingeniería Informá
+- [Examenes_Ejercicios_ProgIV](https://github.com/Fernius07/Examenes_Ejercicios_ProgIV) · ★ 1 — Ejercicios y exámenes de la asignatura de Programación IV del Grado en Ingeniería Informática de la 
+- [trayko](https://github.com/Fernius07/trayko) · ★ 1 — Trayko no es una simple lista digital. Es un ecosistema inteligente que elimina el estrés del superm
+- [csv-visual](https://github.com/Fernius07/csv-visual) · ★ 1
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>25</b> public repositories, <b>8</b> stars, <b>325</b> contributions in the last year, a longest streak of <b>4</b> days and <b>4</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=fernius07&theme=neon" alt="fernius07 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=fernius07&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59263688%3Fu%3D6ce3800c9fc19661057458b07f39ccd6613ea505%26v%3D4" alt="fernius07 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Iñigo Fernández García · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernius07">GitSkins</a></sub></p>
