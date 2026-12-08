@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="452" viewBox="0 0 860 452" role="img" aria-label="Fernius07 top projects panel">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="274" viewBox="0 0 860 274" role="img" aria-label="Fernius07 top projects panel">
   <defs>
     <linearGradient id="fp-projects-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0a0e1a"/>
@@ -59,16 +59,16 @@
     @keyframes fp-projects-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   </style>
   <g id="fp-projects">
-    <rect width="860" height="452" rx="20" fill="url(#fp-projects-bg)"/>
-    <ellipse class="aura-orb-a" cx="138" cy="81" rx="206" ry="208" fill="url(#fp-projects-orb-0)"/>
-    <ellipse class="aura-orb-b" cx="654" cy="99" rx="241" ry="190" fill="url(#fp-projects-orb-1)"/>
-    <ellipse class="aura-orb-c" cx="499" cy="398" rx="310" ry="154" fill="url(#fp-projects-orb-2)"/>
-    <ellipse class="aura-orb-b" cx="826" cy="353" rx="172" ry="190" fill="url(#fp-projects-orb-3)"/>
+    <rect width="860" height="274" rx="20" fill="url(#fp-projects-bg)"/>
+    <ellipse class="aura-orb-a" cx="138" cy="49" rx="206" ry="126" fill="url(#fp-projects-orb-0)"/>
+    <ellipse class="aura-orb-b" cx="654" cy="60" rx="241" ry="115" fill="url(#fp-projects-orb-1)"/>
+    <ellipse class="aura-orb-c" cx="499" cy="241" rx="310" ry="93" fill="url(#fp-projects-orb-2)"/>
+    <ellipse class="aura-orb-b" cx="826" cy="214" rx="172" ry="115" fill="url(#fp-projects-orb-3)"/>
     <text x="30" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="2" fill="#0ea5e9">PROJECTS.LIST</text>
     <text x="180" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc" fill-opacity="0.8">./projects.sh --all</text>
-    <text x="830" y="40" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc" fill-opacity="0.7">3 projects</text>
+    <text x="830" y="40" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc" fill-opacity="0.7">2 projects</text>
     <line x1="28" y1="52" x2="832" y2="52" stroke="#0ea5e9" stroke-opacity="0.5" stroke-width="1.5"/>
-    <a href="https://github.com/Fernius07/portfolio" target="_blank">
+    <a href="https://github.com/Fernius07/GTA-VI-Radios" target="_blank">
       <g opacity="0" transform="translate(28,88)">
         <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.25s" fill="freeze"/>
         <rect width="394" height="162" rx="13" fill="rgba(8,8,12,0.5)" stroke="#38bdf8">
@@ -76,18 +76,19 @@
         </rect>
         <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#0ea5e9" fill-opacity="0.06"/>
         <line x1="0" y1="30" x2="394" y2="30" stroke="#38bdf8" stroke-opacity="0.5"/>
-        <text x="16" y="19.5" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#7dd3fc"><tspan fill="#0ea5e9">&#8226;</tspan> portfolio</text>
+        <text x="16" y="19.5" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#7dd3fc"><tspan fill="#0ea5e9">&#8226;</tspan> GTA-VI-Radios</text>
         <circle cx="378" cy="15" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-        <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#38bdf8">portfolio<tspan fill="#0ea5e9"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.65s" repeatCount="indefinite"/></tspan></text>
-      <text x="18" y="79" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">No description provided.</text>
+        <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#38bdf8">GTA-VI-Radios<tspan fill="#0ea5e9"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.65s" repeatCount="indefinite"/></tspan></text>
+      <text x="18" y="79" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">Interactive GTA VI web radio</text>
+      <text x="18" y="95" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">simulator with 25 continuous statio…</text>
         <rect x="18" y="112" width="92" height="18" rx="9" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.4"/>
-        <text x="64.0" y="124.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#0ea5e9">JavaScript</text>
-        <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc"><tspan fill="#f1e05a">&#9733;</tspan> 0<tspan fill="#7dd3fc" fill-opacity="0.7" dx="12">updated 22h ago</tspan></text>
-        <circle cx="348" cy="92" r="25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="8"/><circle cx="348" cy="92" r="25" fill="none" stroke="#f1e05a" stroke-width="8" stroke-dasharray="133.26 23.82" stroke-dashoffset="0.00" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.55s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="133.26 23.82" dur="0.6s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#8f57c7" stroke-width="8" stroke-dasharray="23.40 133.68" stroke-dashoffset="-133.26" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.73s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="23.40 133.68" dur="0.6s" begin="0.73s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#e34c26" stroke-width="8" stroke-dasharray="0.42 156.66" stroke-dashoffset="-156.66" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.91s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="0.42 156.66" dur="0.6s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle>
-        <text x="348" y="96" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#38bdf8">85%</text>
+        <text x="64.0" y="124.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#0ea5e9">TypeScript</text>
+        <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc"><tspan fill="#4b8cd2">&#9733;</tspan> 1<tspan fill="#7dd3fc" fill-opacity="0.7" dx="12">updated 1d ago</tspan></text>
+        <circle cx="348" cy="92" r="25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="8"/><circle cx="348" cy="92" r="25" fill="none" stroke="#4b8cd2" stroke-width="8" stroke-dasharray="153.94 3.14" stroke-dashoffset="0.00" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.55s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="153.94 3.14" dur="0.6s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#8f57c7" stroke-width="8" stroke-dasharray="2.31 154.77" stroke-dashoffset="-153.94" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.73s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="2.31 154.77" dur="0.6s" begin="0.73s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#e34c26" stroke-width="8" stroke-dasharray="0.83 156.25" stroke-dashoffset="-156.25" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.91s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="0.83 156.25" dur="0.6s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle>
+        <text x="348" y="96" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#38bdf8">98%</text>
       </g>
     </a>
-    <a href="https://github.com/Fernius07/GTA-VI-Radios" target="_blank">
+    <a href="https://github.com/Fernius07/PantallaVuelosESP" target="_blank">
       <g opacity="0" transform="translate(438,88)">
         <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.40s" fill="freeze"/>
         <rect width="394" height="162" rx="13" fill="rgba(8,8,12,0.5)" stroke="#38bdf8">
@@ -95,37 +96,17 @@
         </rect>
         <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#0ea5e9" fill-opacity="0.06"/>
         <line x1="0" y1="30" x2="394" y2="30" stroke="#38bdf8" stroke-opacity="0.5"/>
-        <text x="16" y="19.5" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#7dd3fc"><tspan fill="#0ea5e9">&#8226;</tspan> GTA-VI-Radios</text>
-        <circle cx="378" cy="15" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-        <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#38bdf8">GTA-VI-Radios<tspan fill="#0ea5e9"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.80s" repeatCount="indefinite"/></tspan></text>
-      <text x="18" y="79" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">Interactive GTA VI web radio</text>
-      <text x="18" y="95" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">simulator with 25 continuous statio…</text>
-        <rect x="18" y="112" width="92" height="18" rx="9" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.4"/>
-        <text x="64.0" y="124.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#0ea5e9">TypeScript</text>
-        <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc"><tspan fill="#4b8cd2">&#9733;</tspan> 1<tspan fill="#7dd3fc" fill-opacity="0.7" dx="12">updated 1d ago</tspan></text>
-        <circle cx="348" cy="92" r="25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="8"/><circle cx="348" cy="92" r="25" fill="none" stroke="#4b8cd2" stroke-width="8" stroke-dasharray="153.94 3.14" stroke-dashoffset="0.00" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.70s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="153.94 3.14" dur="0.6s" begin="0.70s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#8f57c7" stroke-width="8" stroke-dasharray="2.31 154.77" stroke-dashoffset="-153.94" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.88s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="2.31 154.77" dur="0.6s" begin="0.88s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#e34c26" stroke-width="8" stroke-dasharray="0.83 156.25" stroke-dashoffset="-156.25" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.06s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="0.83 156.25" dur="0.6s" begin="1.06s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle>
-        <text x="348" y="96" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#38bdf8">98%</text>
-      </g>
-    </a>
-    <a href="https://github.com/Fernius07/PantallaVuelosESP" target="_blank">
-      <g opacity="0" transform="translate(233,266)">
-        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze"/>
-        <rect width="394" height="162" rx="13" fill="rgba(8,8,12,0.5)" stroke="#38bdf8">
-          <animate attributeName="stroke-opacity" values="0.45;0.85;0.45" dur="4.5s" begin="1.95s" repeatCount="indefinite"/>
-        </rect>
-        <path d="M0 13 a13 13 0 0 1 13 -13 h368 a13 13 0 0 1 13 13 v17 h-394 z" fill="#0ea5e9" fill-opacity="0.06"/>
-        <line x1="0" y1="30" x2="394" y2="30" stroke="#38bdf8" stroke-opacity="0.5"/>
         <text x="16" y="19.5" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#7dd3fc"><tspan fill="#0ea5e9">&#8226;</tspan> PantallaVuelosESP</text>
         <circle cx="378" cy="15" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-        <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#38bdf8">PantallaVuelosESP<tspan fill="#0ea5e9"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.95s" repeatCount="indefinite"/></tspan></text>
+        <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#38bdf8">PantallaVuelosESP<tspan fill="#0ea5e9"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" begin="0.80s" repeatCount="indefinite"/></tspan></text>
       <text x="18" y="79" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#7dd3fc">No description provided.</text>
         <rect x="18" y="112" width="76" height="18" rx="9" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.4"/>
         <text x="56.0" y="124.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#0ea5e9">Python</text>
         <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7dd3fc"><tspan fill="#3572A5">&#9733;</tspan> 0<tspan fill="#7dd3fc" fill-opacity="0.7" dx="12">updated 1d ago</tspan></text>
-        <circle cx="348" cy="92" r="25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="8"/><circle cx="348" cy="92" r="25" fill="none" stroke="#3572A5" stroke-width="8" stroke-dasharray="76.16 80.92" stroke-dashoffset="0.00" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.85s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="76.16 80.92" dur="0.6s" begin="0.85s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#f1e05a" stroke-width="8" stroke-dasharray="45.47 111.61" stroke-dashoffset="-76.16" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.03s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="45.47 111.61" dur="0.6s" begin="1.03s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#e34c26" stroke-width="8" stroke-dasharray="18.88 138.20" stroke-dashoffset="-121.63" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.21s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="18.88 138.20" dur="0.6s" begin="1.21s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#8f57c7" stroke-width="8" stroke-dasharray="16.57 140.51" stroke-dashoffset="-140.51" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.39s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="16.57 140.51" dur="0.6s" begin="1.39s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle>
+        <circle cx="348" cy="92" r="25" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="8"/><circle cx="348" cy="92" r="25" fill="none" stroke="#3572A5" stroke-width="8" stroke-dasharray="76.16 80.92" stroke-dashoffset="0.00" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.70s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="76.16 80.92" dur="0.6s" begin="0.70s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#f1e05a" stroke-width="8" stroke-dasharray="45.47 111.61" stroke-dashoffset="-76.16" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.88s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="45.47 111.61" dur="0.6s" begin="0.88s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#e34c26" stroke-width="8" stroke-dasharray="18.88 138.20" stroke-dashoffset="-121.63" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.06s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="18.88 138.20" dur="0.6s" begin="1.06s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle><circle cx="348" cy="92" r="25" fill="none" stroke="#8f57c7" stroke-width="8" stroke-dasharray="16.57 140.51" stroke-dashoffset="-140.51" transform="rotate(-90 348 92)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.24s" fill="freeze"/><animate attributeName="stroke-dasharray" from="0 157.08" to="16.57 140.51" dur="0.6s" begin="1.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0 0.2 1"/></circle>
         <text x="348" y="96" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#38bdf8">48%</text>
       </g>
     </a>
-    <rect x="0.5" y="0.5" width="859" height="451" rx="19.5" fill="none" stroke="#38bdf8" stroke-opacity="0.62"/>
+    <rect x="0.5" y="0.5" width="859" height="273" rx="19.5" fill="none" stroke="#38bdf8" stroke-opacity="0.62"/>
   </g>
 </svg>
